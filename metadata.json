@@ -1,0 +1,8 @@
+{
+  "name": "Remix Ancient Indian Palace Interior 3D",
+  "description": "A 3D horror investigation game featuring 1000 progressively generated levels, character selection, procedural palace mysteries, and dynamic demonic stalker AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
